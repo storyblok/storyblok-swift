@@ -30,6 +30,16 @@ Follow the guide to learn how to fetch and render content, use a custom content 
 
 https://www.storyblok.com/docs/guides/apple-platforms
 
+## ✅ Requirements
+
+- **Swift** 6.2 or later (Xcode 26 or later)
+- **iOS** 17 or later
+- **macOS**, **tvOS** and **watchOS**: the latest versions
+
+CI runs the test suite on every platform with the latest Xcode and its simulators. iOS 17 was last checked by hand with version 2.0.0, on iOS 17.0 and 17.5 simulators.
+
+`Package.swift` allows deployment back to iOS 16, macOS 13, tvOS 16 and watchOS 9, but those older versions aren't tested.
+
 ## 📦 Products
 
 This package consists of the following libraries:
